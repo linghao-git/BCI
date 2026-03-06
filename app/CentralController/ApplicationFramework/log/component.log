@@ -1,0 +1,15 @@
+2026-03-05 21:08:37.657 - componentLogger - Launcher.startup - ERROR - 组件注册运行发生异常:Failed to bind to address [::]:7963; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+Traceback (most recent call last):
+  File "D:\YAN\BCI\bci-abcdef-main\app\CentralController\ApplicationFramework\launcher\Launcher.py", line 89, in startup
+    await self.__application_task
+  File "D:\YAN\BCI\bci-abcdef-main\app\CentralController\CentralController/application\ApplicationImplement.py", line 200, in run
+    await rpc_controller.startup()
+  File "D:\YAN\BCI\bci-abcdef-main\app\CentralController\CentralController\control\RPCController.py", line 52, in startup
+    await self.__rpc_server.startup()
+  File "D:\YAN\BCI\bci-abcdef-main\app\CentralController\CentralController\control\GrpcServer.py", line 45, in startup
+    self.__server.add_insecure_port(listen_addr)
+  File "D:\Anaconda\envs\BCI\lib\site-packages\grpc\aio\_server.py", line 102, in add_insecure_port
+    return _common.validate_port_binding_result(
+  File "D:\Anaconda\envs\BCI\lib\site-packages\grpc\_common.py", line 181, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address [::]:7963; set GRPC_VERBOSITY=debug environment variable to see detailed error message.

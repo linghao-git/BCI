@@ -1,0 +1,682 @@
+2026-03-05 21:02:00.782 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，central_controller组件注册
+2026-03-05 21:02:01.119 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_1.command_control消息
+2026-03-05 21:02:01.122 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_1.command_control', topic='collector_group_1.command_control')
+2026-03-05 21:02:01.581 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_2.command_control消息
+2026-03-05 21:02:01.587 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_2.command_control', topic='collector_group_2.command_control')
+2026-03-05 21:02:01.904 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_3.command_control消息
+2026-03-05 21:02:01.906 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_3.command_control', topic='collector_group_3.command_control')
+2026-03-05 21:02:02.213 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的data_storage.command_control消息
+2026-03-05 21:02:02.215 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='data_storage.command_control', topic='data_storage.command_control')
+2026-03-05 21:02:02.522 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的database.command_control消息
+2026-03-05 21:02:02.527 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='database.command_control', topic='database.command_control')
+2026-03-05 21:02:02.821 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.command_control消息
+2026-03-05 21:02:02.826 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:02:03.125 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.random_number_seeds消息
+2026-03-05 21:02:03.129 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:02:03.532 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.command_control消息
+2026-03-05 21:02:03.538 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.command_control', topic='stimulator_group_2.command_control')
+2026-03-05 21:02:03.863 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.random_number_seeds消息
+2026-03-05 21:02:03.867 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.random_number_seeds', topic='stimulator_group_2.random_number_seeds')
+2026-03-05 21:02:04.158 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.command_control消息
+2026-03-05 21:02:04.162 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.command_control', topic='stimulator_group_3.command_control')
+2026-03-05 21:02:04.447 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.random_number_seeds消息
+2026-03-05 21:02:04.451 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.random_number_seeds', topic='stimulator_group_3.random_number_seeds')
+2026-03-05 21:02:04.672 - centralControllerLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:02:04.685 - centralControllerLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <CentralController.control.CentralManagementControlServer.CentralManagementControlServer object at 0x000001A866781150>
+2026-03-05 21:02:04.687 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:7963
+2026-03-05 21:02:04.688 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:02:05.321 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:06.307 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:07.312 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:08.308 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:09.316 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:10.312 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:11.312 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:12.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:13.318 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:14.312 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:15.306 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:16.318 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:17.314 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:18.316 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:19.318 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:20.314 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:21.320 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:22.310 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:23.309 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:24.321 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:25.329 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:26.332 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:27.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:28.179 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，collector_group_1组件注册
+2026-03-05 21:02:28.180 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - collector_group_1组件注册成功
+2026-03-05 21:02:28.182 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='collector_group_1', component_type='COLLECTOR', component_info={'data_sender': {'data_sender_class_file': 'Collector/datasender/FinalModeDataSender.py', 'data_sender_class_name': 'FinalModeDataSender'}, 'external_trigger_rpc_address': '[::]:8972', 'message': {'command_control': None, 'external_trigger': None, 'send_data': None}, 'receiver': {'receiver_class_file': 'Collector/receiver/virtual_receiver/VirtualReceiverImplement.py', 'receiver_class_name': 'VirtualReceiverImplement'}})
+2026-03-05 21:02:28.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:28.437 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，team_0.group_1组件注册
+2026-03-05 21:02:28.438 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - team_0.group_1组件注册成功
+2026-03-05 21:02:28.440 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='team_0.group_1', component_type='PROCESSOR', component_info={'algorithm_connection': {'address': 'localhost:9981'}})
+2026-03-05 21:02:28.913 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的send_data消息
+2026-03-05 21:02:28.919 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='send_data', topic='group_1.data')
+2026-03-05 21:02:29.118 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的command_control消息
+2026-03-05 21:02:29.123 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='command_control', topic='team_0.group_1.command_control')
+2026-03-05 21:02:29.331 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:29.538 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的virtual_receiver_custom_control消息
+2026-03-05 21:02:29.541 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='virtual_receiver_custom_control', topic='collector_group_1.virtual_receiver_custom_control')
+2026-03-05 21:02:29.875 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的eeg_1消息
+2026-03-05 21:02:29.879 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='eeg_1', topic='group_1.data')
+2026-03-05 21:02:30.066 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的external_trigger消息
+2026-03-05 21:02:30.069 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='external_trigger', topic='collector_group_1.external_trigger')
+2026-03-05 21:02:30.336 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的report消息
+2026-03-05 21:02:30.340 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='report', topic='team_0.group_1.report')
+2026-03-05 21:02:30.349 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:31.126 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的command_control消息
+2026-03-05 21:02:31.131 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='command_control', topic='collector_group_1.command_control')
+2026-03-05 21:02:31.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:32.185 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，stimulator_group_1组件注册
+2026-03-05 21:02:32.185 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - stimulator_group_1组件注册成功
+2026-03-05 21:02:32.187 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='stimulator_group_1', component_type='STIMULATOR', component_info={'component_id': 'stimulator_group_1', 'component_type': 'STIMULATOR', 'external_trigger_address': '127.0.0.1:8972', 'message': {'command_control': None, 'external_trigger': None, 'feedback_control': None, 'information': None, 'random_number_seeds': None}, 'paradigm': {'paradigm_class_file': 'Stimulator/Paradigm/ssvep/ssvep.py', 'paradigm_class_name': 'SSVEP'}, 'trigger_sender': {'port': 'COM4', 'triggerBoxHandle': 'serial', 'trigger_sender_class_file': 'Stimulator/facade/ExternalTriggerSend.py', 'trigger_sender_class_name': 'ExternalTriggerSend'}})
+2026-03-05 21:02:32.336 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:33.330 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:34.332 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:35.330 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:36.324 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:37.338 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:38.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:39.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:40.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:41.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:42.324 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:43.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:44.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:45.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:45.933 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的information消息
+2026-03-05 21:02:45.936 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='information', topic='group_1.data')
+2026-03-05 21:02:46.275 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的random_number_seeds消息
+2026-03-05 21:02:46.279 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:02:46.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:46.554 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的feedback_control消息
+2026-03-05 21:02:46.559 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='feedback_control', topic='team_0.group_1.report')
+2026-03-05 21:02:46.717 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的command_control消息
+2026-03-05 21:02:46.721 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:02:47.345 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:48.338 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:49.189 - centralControllerLogger - CentralManagementControlServer.start_group - INFO - 收到系统group_1组启动请求
+2026-03-05 21:02:49.195 - centralControllerLogger - ProcessManager.start_group - INFO - group_1采集设备信息发送
+2026-03-05 21:02:50.213 - centralControllerLogger - ProcessManager.start_group - INFO - 启动group_1采集设备数据发送
+2026-03-05 21:02:51.231 - centralControllerLogger - ProcessManager.start_group - INFO - group_1发送随机数种子: 0.5763583095652104
+2026-03-05 21:02:52.241 - centralControllerLogger - ProcessManager.start_group - INFO - group_1启动刺激组件
+2026-03-05 21:02:53.258 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:54.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:55.329 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:56.324 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:57.333 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:58.331 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:02:59.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:00.334 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:01.337 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:02.326 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:03.332 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:04.328 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:05.333 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:06.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:07.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:08.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:09.326 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:10.326 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:11.331 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:12.329 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:13.326 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:14.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:15.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:16.326 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:17.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:18.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:19.330 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:20.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:21.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:22.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:23.332 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:24.329 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:25.336 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:26.330 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:27.329 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:28.336 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:29.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:30.324 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:31.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:32.335 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:33.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:34.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:35.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:36.333 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:37.335 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:38.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:39.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:40.326 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:41.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:42.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:43.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:44.326 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:45.321 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:46.330 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:47.328 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:48.332 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:49.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:50.335 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:51.321 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:52.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:53.321 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:54.327 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:55.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:56.325 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:57.322 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:03:57.695 - centralControllerLogger - CentralManagementControlServer.start_group - INFO - 收到系统group_1组启动请求
+2026-03-05 21:03:57.698 - centralControllerLogger - ProcessManager.start_group - INFO - group_1采集设备信息发送
+2026-03-05 21:03:58.712 - centralControllerLogger - ProcessManager.start_group - INFO - 启动group_1采集设备数据发送
+2026-03-05 21:03:59.724 - centralControllerLogger - ProcessManager.start_group - INFO - group_1发送随机数种子: 0.4980744892168577
+2026-03-05 21:04:00.721 - centralControllerLogger - ProcessManager.start_group - INFO - group_1启动刺激组件
+2026-03-05 21:04:01.725 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:04:02.412 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:04:03.315 - centralControllerLogger - CentralManagementControlServer.start_group - INFO - 收到系统group_1组启动请求
+2026-03-05 21:04:03.317 - centralControllerLogger - ProcessManager.start_group - INFO - group_1采集设备信息发送
+2026-03-05 21:04:04.338 - centralControllerLogger - ProcessManager.start_group - INFO - 启动group_1采集设备数据发送
+2026-03-05 21:04:05.353 - centralControllerLogger - ProcessManager.start_group - INFO - group_1发送随机数种子: 0.15331286393026156
+2026-03-05 21:04:06.366 - centralControllerLogger - ProcessManager.start_group - INFO - group_1启动刺激组件
+2026-03-05 21:04:07.383 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:04:08.323 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:04:09.329 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:04:10.324 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:19.587 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，central_controller组件注册
+2026-03-05 21:05:19.936 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_1.command_control消息
+2026-03-05 21:05:19.940 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_1.command_control', topic='collector_group_1.command_control')
+2026-03-05 21:05:20.454 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_2.command_control消息
+2026-03-05 21:05:20.458 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_2.command_control', topic='collector_group_2.command_control')
+2026-03-05 21:05:20.781 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_3.command_control消息
+2026-03-05 21:05:20.786 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_3.command_control', topic='collector_group_3.command_control')
+2026-03-05 21:05:21.128 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的data_storage.command_control消息
+2026-03-05 21:05:21.133 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='data_storage.command_control', topic='data_storage.command_control')
+2026-03-05 21:05:21.425 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的database.command_control消息
+2026-03-05 21:05:21.429 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='database.command_control', topic='database.command_control')
+2026-03-05 21:05:21.769 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.command_control消息
+2026-03-05 21:05:21.774 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:05:22.069 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.random_number_seeds消息
+2026-03-05 21:05:22.074 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:05:22.411 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.command_control消息
+2026-03-05 21:05:22.416 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.command_control', topic='stimulator_group_2.command_control')
+2026-03-05 21:05:22.752 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.random_number_seeds消息
+2026-03-05 21:05:22.756 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.random_number_seeds', topic='stimulator_group_2.random_number_seeds')
+2026-03-05 21:05:23.055 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.command_control消息
+2026-03-05 21:05:23.060 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.command_control', topic='stimulator_group_3.command_control')
+2026-03-05 21:05:23.381 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.random_number_seeds消息
+2026-03-05 21:05:23.386 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.random_number_seeds', topic='stimulator_group_3.random_number_seeds')
+2026-03-05 21:05:23.613 - centralControllerLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:05:23.614 - centralControllerLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <CentralController.control.CentralManagementControlServer.CentralManagementControlServer object at 0x00000195C0031150>
+2026-03-05 21:05:23.623 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:7963
+2026-03-05 21:05:23.624 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:05:24.007 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:24.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:26.005 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:26.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:28.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:28.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:29.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:31.001 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:31.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:33.004 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:34.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:35.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:35.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:36.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:37.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:39.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:40.006 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:41.005 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:41.996 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:42.266 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，collector_group_1组件注册
+2026-03-05 21:05:42.267 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - collector_group_1组件注册成功
+2026-03-05 21:05:42.269 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='collector_group_1', component_type='COLLECTOR', component_info={'data_sender': {'data_sender_class_file': 'Collector/datasender/FinalModeDataSender.py', 'data_sender_class_name': 'FinalModeDataSender'}, 'external_trigger_rpc_address': '[::]:8972', 'message': {'command_control': None, 'external_trigger': None, 'send_data': None}, 'receiver': {'receiver_class_file': 'Collector/receiver/virtual_receiver/VirtualReceiverImplement.py', 'receiver_class_name': 'VirtualReceiverImplement'}})
+2026-03-05 21:05:42.509 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，team_0.group_1组件注册
+2026-03-05 21:05:42.509 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - team_0.group_1组件注册成功
+2026-03-05 21:05:42.512 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='team_0.group_1', component_type='PROCESSOR', component_info={'algorithm_connection': {'address': 'localhost:9981'}})
+2026-03-05 21:05:43.003 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:43.027 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的send_data消息
+2026-03-05 21:05:43.032 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='send_data', topic='group_1.data')
+2026-03-05 21:05:43.272 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的command_control消息
+2026-03-05 21:05:43.280 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='command_control', topic='team_0.group_1.command_control')
+2026-03-05 21:05:43.690 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的virtual_receiver_custom_control消息
+2026-03-05 21:05:43.696 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='virtual_receiver_custom_control', topic='collector_group_1.virtual_receiver_custom_control')
+2026-03-05 21:05:44.009 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:44.095 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，stimulator_group_1组件注册
+2026-03-05 21:05:44.096 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - stimulator_group_1组件注册成功
+2026-03-05 21:05:44.098 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='stimulator_group_1', component_type='STIMULATOR', component_info={'component_id': 'stimulator_group_1', 'component_type': 'STIMULATOR', 'external_trigger_address': '127.0.0.1:8972', 'message': {'command_control': None, 'external_trigger': None, 'feedback_control': None, 'information': None, 'random_number_seeds': None}, 'paradigm': {'paradigm_class_file': 'Stimulator/Paradigm/ssvep/ssvep.py', 'paradigm_class_name': 'SSVEP'}, 'trigger_sender': {'port': 'COM4', 'triggerBoxHandle': 'serial', 'trigger_sender_class_file': 'Stimulator/facade/ExternalTriggerSend.py', 'trigger_sender_class_name': 'ExternalTriggerSend'}})
+2026-03-05 21:05:44.473 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的eeg_1消息
+2026-03-05 21:05:44.479 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='eeg_1', topic='group_1.data')
+2026-03-05 21:05:44.940 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的external_trigger消息
+2026-03-05 21:05:44.947 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='external_trigger', topic='collector_group_1.external_trigger')
+2026-03-05 21:05:45.005 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:45.344 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的report消息
+2026-03-05 21:05:45.348 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='report', topic='team_0.group_1.report')
+2026-03-05 21:05:45.880 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的command_control消息
+2026-03-05 21:05:45.883 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='command_control', topic='collector_group_1.command_control')
+2026-03-05 21:05:45.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:46.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:47.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:48.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:49.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:50.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:51.189 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的information消息
+2026-03-05 21:05:51.195 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='information', topic='group_1.data')
+2026-03-05 21:05:51.528 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的random_number_seeds消息
+2026-03-05 21:05:51.534 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:05:51.821 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的feedback_control消息
+2026-03-05 21:05:51.825 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='feedback_control', topic='team_0.group_1.report')
+2026-03-05 21:05:51.984 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的command_control消息
+2026-03-05 21:05:51.991 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:05:52.010 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:53.001 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:53.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:55.008 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:56.004 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:56.999 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:57.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:58.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:05:59.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:00.277 - centralControllerLogger - CentralManagementControlServer.start_group - INFO - 收到系统group_1组启动请求
+2026-03-05 21:06:00.281 - centralControllerLogger - ProcessManager.start_group - INFO - group_1采集设备信息发送
+2026-03-05 21:06:01.283 - centralControllerLogger - ProcessManager.start_group - INFO - 启动group_1采集设备数据发送
+2026-03-05 21:06:02.282 - centralControllerLogger - ProcessManager.start_group - INFO - group_1发送随机数种子: 0.22575884207043673
+2026-03-05 21:06:03.283 - centralControllerLogger - ProcessManager.start_group - INFO - group_1启动刺激组件
+2026-03-05 21:06:04.295 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:05.008 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:05.996 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:07.002 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:07.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:09.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:10.007 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:10.999 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:12.003 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:13.005 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:14.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:14.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:15.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:17.008 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:17.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:18.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:20.004 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:20.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:22.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:23.006 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:23.999 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:25.006 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:25.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:27.002 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:27.996 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:28.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:30.001 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:31.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:32.005 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:32.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:34.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:35.001 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:36.003 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:37.007 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:38.003 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:39.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:40.003 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:41.000 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:41.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:43.001 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:43.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:44.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:45.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:46.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:47.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:48.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:50.004 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:50.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:51.998 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:52.999 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:53.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:55.004 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:55.994 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:57.008 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:57.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:06:58.997 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:00.001 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:00.046 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:00.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:01.043 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:01.995 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:02.027 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:03.002 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:03.036 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:04.191 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:05.038 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:06.207 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:07.030 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:23.240 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，team_0.group_1组件注册
+2026-03-05 21:07:23.442 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，stimulator_group_1组件注册
+2026-03-05 21:07:23.617 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，collector_group_1组件注册
+2026-03-05 21:07:23.749 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，central_controller组件注册
+2026-03-05 21:07:25.052 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的report消息
+2026-03-05 21:07:25.052 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='report', topic='team_0.group_1.report')
+2026-03-05 21:07:25.057 - centralControllerLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:07:25.060 - centralControllerLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <CentralController.control.CentralManagementControlServer.CentralManagementControlServer object at 0x0000029CF18D1150>
+2026-03-05 21:07:25.062 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:7963
+2026-03-05 21:07:25.067 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:07:25.107 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的command_control消息
+2026-03-05 21:07:25.113 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='command_control', topic='team_0.group_1.command_control')
+2026-03-05 21:07:25.198 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的eeg_1消息
+2026-03-05 21:07:25.203 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='eeg_1', topic='group_1.data')
+2026-03-05 21:07:25.282 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的information消息
+2026-03-05 21:07:25.282 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='information', topic='group_1.data')
+2026-03-05 21:07:25.352 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的command_control消息
+2026-03-05 21:07:25.352 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:07:25.411 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的feedback_control消息
+2026-03-05 21:07:25.411 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='feedback_control', topic='team_0.group_1.report')
+2026-03-05 21:07:25.472 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的random_number_seeds消息
+2026-03-05 21:07:25.472 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:07:25.510 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:25.575 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的send_data消息
+2026-03-05 21:07:25.580 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='send_data', topic='group_1.data')
+2026-03-05 21:07:25.632 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的virtual_receiver_custom_control消息
+2026-03-05 21:07:25.639 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='virtual_receiver_custom_control', topic='collector_group_1.virtual_receiver_custom_control')
+2026-03-05 21:07:25.692 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的external_trigger消息
+2026-03-05 21:07:25.698 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='external_trigger', topic='collector_group_1.external_trigger')
+2026-03-05 21:07:25.738 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的command_control消息
+2026-03-05 21:07:25.745 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='command_control', topic='collector_group_1.command_control')
+2026-03-05 21:07:25.815 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_1.command_control消息
+2026-03-05 21:07:25.822 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_1.command_control', topic='collector_group_1.command_control')
+2026-03-05 21:07:25.845 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_3.command_control消息
+2026-03-05 21:07:25.846 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_3.command_control', topic='collector_group_3.command_control')
+2026-03-05 21:07:25.849 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的data_storage.command_control消息
+2026-03-05 21:07:25.850 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='data_storage.command_control', topic='data_storage.command_control')
+2026-03-05 21:07:25.853 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的database.command_control消息
+2026-03-05 21:07:25.863 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='database.command_control', topic='database.command_control')
+2026-03-05 21:07:25.969 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.command_control消息
+2026-03-05 21:07:25.978 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.command_control', topic='stimulator_group_2.command_control')
+2026-03-05 21:07:26.035 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.command_control消息
+2026-03-05 21:07:26.037 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:07:26.120 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.random_number_seeds消息
+2026-03-05 21:07:26.124 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:07:26.188 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.random_number_seeds消息
+2026-03-05 21:07:26.193 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.random_number_seeds', topic='stimulator_group_3.random_number_seeds')
+2026-03-05 21:07:26.223 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.command_control消息
+2026-03-05 21:07:26.233 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.command_control', topic='stimulator_group_3.command_control')
+2026-03-05 21:07:26.329 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.random_number_seeds消息
+2026-03-05 21:07:26.335 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.random_number_seeds', topic='stimulator_group_2.random_number_seeds')
+2026-03-05 21:07:26.385 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_2.command_control消息
+2026-03-05 21:07:26.390 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_2.command_control', topic='collector_group_2.command_control')
+2026-03-05 21:07:26.504 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:27.595 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:28.502 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:29.501 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:30.500 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:31.508 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:32.495 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:33.504 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:34.500 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:35.508 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:36.495 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:37.494 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:38.501 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:39.495 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:40.505 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:41.503 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:42.498 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:43.504 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:44.500 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:45.499 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:46.501 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:47.508 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:48.494 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:49.595 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:50.499 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:51.245 - centralControllerLogger - CentralManagementControlServer.start_group - INFO - 收到系统group_1组启动请求
+2026-03-05 21:07:51.246 - centralControllerLogger - ProcessManager.start_group - INFO - group_1采集设备信息发送
+2026-03-05 21:07:52.259 - centralControllerLogger - ProcessManager.start_group - INFO - 启动group_1采集设备数据发送
+2026-03-05 21:07:53.274 - centralControllerLogger - ProcessManager.start_group - INFO - group_1发送随机数种子: 0.613397688813048
+2026-03-05 21:07:54.285 - centralControllerLogger - ProcessManager.start_group - INFO - group_1启动刺激组件
+2026-03-05 21:07:55.292 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:55.495 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:56.503 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:57.500 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:58.498 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:07:59.496 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:00.225 - centralControllerLogger - CentralManagementControlServer.start_group - INFO - 收到系统group_1组启动请求
+2026-03-05 21:08:00.225 - centralControllerLogger - ProcessManager.start_group - INFO - group_1采集设备信息发送
+2026-03-05 21:08:01.238 - centralControllerLogger - ProcessManager.start_group - INFO - 启动group_1采集设备数据发送
+2026-03-05 21:08:02.247 - centralControllerLogger - ProcessManager.start_group - INFO - group_1发送随机数种子: 0.6117649337659886
+2026-03-05 21:08:03.257 - centralControllerLogger - ProcessManager.start_group - INFO - group_1启动刺激组件
+2026-03-05 21:08:04.284 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:04.496 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:05.493 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:06.503 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:07.505 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:08.495 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:09.510 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:08:33.367 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，central_controller组件注册
+2026-03-05 21:08:33.755 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_1.command_control消息
+2026-03-05 21:08:33.760 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_1.command_control', topic='collector_group_1.command_control')
+2026-03-05 21:08:34.286 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_2.command_control消息
+2026-03-05 21:08:34.290 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_2.command_control', topic='collector_group_2.command_control')
+2026-03-05 21:08:34.648 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_3.command_control消息
+2026-03-05 21:08:34.652 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_3.command_control', topic='collector_group_3.command_control')
+2026-03-05 21:08:34.996 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的data_storage.command_control消息
+2026-03-05 21:08:35.001 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='data_storage.command_control', topic='data_storage.command_control')
+2026-03-05 21:08:35.341 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的database.command_control消息
+2026-03-05 21:08:35.346 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='database.command_control', topic='database.command_control')
+2026-03-05 21:08:35.674 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.command_control消息
+2026-03-05 21:08:35.678 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:08:36.011 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.random_number_seeds消息
+2026-03-05 21:08:36.017 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:08:36.345 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.command_control消息
+2026-03-05 21:08:36.349 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.command_control', topic='stimulator_group_2.command_control')
+2026-03-05 21:08:36.697 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.random_number_seeds消息
+2026-03-05 21:08:36.702 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.random_number_seeds', topic='stimulator_group_2.random_number_seeds')
+2026-03-05 21:08:37.033 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.command_control消息
+2026-03-05 21:08:37.037 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.command_control', topic='stimulator_group_3.command_control')
+2026-03-05 21:08:37.374 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.random_number_seeds消息
+2026-03-05 21:08:37.378 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.random_number_seeds', topic='stimulator_group_3.random_number_seeds')
+2026-03-05 21:08:37.616 - centralControllerLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:08:37.617 - centralControllerLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <CentralController.control.CentralManagementControlServer.CentralManagementControlServer object at 0x000001B1373A1150>
+2026-03-05 21:09:18.270 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，central_controller组件注册
+2026-03-05 21:09:18.656 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_1.command_control消息
+2026-03-05 21:09:18.662 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_1.command_control', topic='collector_group_1.command_control')
+2026-03-05 21:09:19.162 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_2.command_control消息
+2026-03-05 21:09:19.168 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_2.command_control', topic='collector_group_2.command_control')
+2026-03-05 21:09:19.501 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的collector_group_3.command_control消息
+2026-03-05 21:09:19.505 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='collector_group_3.command_control', topic='collector_group_3.command_control')
+2026-03-05 21:09:19.839 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的data_storage.command_control消息
+2026-03-05 21:09:19.843 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='data_storage.command_control', topic='data_storage.command_control')
+2026-03-05 21:09:20.174 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的database.command_control消息
+2026-03-05 21:09:20.178 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='database.command_control', topic='database.command_control')
+2026-03-05 21:09:20.509 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.command_control消息
+2026-03-05 21:09:20.515 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:09:20.850 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_1.random_number_seeds消息
+2026-03-05 21:09:20.854 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_1.random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:09:21.166 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.command_control消息
+2026-03-05 21:09:21.170 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.command_control', topic='stimulator_group_2.command_control')
+2026-03-05 21:09:21.497 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_2.random_number_seeds消息
+2026-03-05 21:09:21.500 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_2.random_number_seeds', topic='stimulator_group_2.random_number_seeds')
+2026-03-05 21:09:21.839 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.command_control消息
+2026-03-05 21:09:21.843 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.command_control', topic='stimulator_group_3.command_control')
+2026-03-05 21:09:22.181 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自central_controller组件的stimulator_group_3.random_number_seeds消息
+2026-03-05 21:09:22.182 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='central_controller', message_key='stimulator_group_3.random_number_seeds', topic='stimulator_group_3.random_number_seeds')
+2026-03-05 21:09:22.413 - centralControllerLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:09:22.415 - centralControllerLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <CentralController.control.CentralManagementControlServer.CentralManagementControlServer object at 0x000002912B2A1150>
+2026-03-05 21:09:22.425 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:7963
+2026-03-05 21:09:22.426 - centralControllerLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:09:22.810 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:23.797 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:24.792 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:25.792 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:26.801 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:27.797 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:28.791 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:29.800 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:30.796 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:31.801 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:32.799 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:33.803 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:34.800 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:35.796 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:36.795 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:37.796 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:38.792 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:39.792 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:40.793 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:41.719 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，collector_group_1组件注册
+2026-03-05 21:09:41.719 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - collector_group_1组件注册成功
+2026-03-05 21:09:41.722 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='collector_group_1', component_type='COLLECTOR', component_info={'data_sender': {'data_sender_class_file': 'Collector/datasender/FinalModeDataSender.py', 'data_sender_class_name': 'FinalModeDataSender'}, 'external_trigger_rpc_address': '[::]:8972', 'message': {'command_control': None, 'external_trigger': None, 'send_data': None}, 'receiver': {'receiver_class_file': 'Collector/receiver/virtual_receiver/VirtualReceiverImplement.py', 'receiver_class_name': 'VirtualReceiverImplement'}})
+2026-03-05 21:09:41.798 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:41.885 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，team_0.group_1组件注册
+2026-03-05 21:09:41.886 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - team_0.group_1组件注册成功
+2026-03-05 21:09:41.888 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='team_0.group_1', component_type='PROCESSOR', component_info={'algorithm_connection': {'address': 'localhost:9981'}})
+2026-03-05 21:09:42.358 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的send_data消息
+2026-03-05 21:09:42.363 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='send_data', topic='group_1.data')
+2026-03-05 21:09:42.577 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的command_control消息
+2026-03-05 21:09:42.581 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='command_control', topic='team_0.group_1.command_control')
+2026-03-05 21:09:42.805 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:42.981 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的virtual_receiver_custom_control消息
+2026-03-05 21:09:42.986 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='virtual_receiver_custom_control', topic='collector_group_1.virtual_receiver_custom_control')
+2026-03-05 21:09:43.306 - centralControllerLogger - ApplicationImplement.on_register_component - DEBUG - 收到组件注册请求，stimulator_group_1组件注册
+2026-03-05 21:09:43.306 - centralControllerLogger - ServiceCoordinator.on_register_component - INFO - stimulator_group_1组件注册成功
+2026-03-05 21:09:43.308 - centralControllerLogger - ServiceCoordinator.on_register_component - DEBUG - ComponentModel(component_id='stimulator_group_1', component_type='STIMULATOR', component_info={'component_id': 'stimulator_group_1', 'component_type': 'STIMULATOR', 'external_trigger_address': '127.0.0.1:8972', 'message': {'command_control': None, 'external_trigger': None, 'feedback_control': None, 'information': None, 'random_number_seeds': None}, 'paradigm': {'paradigm_class_file': 'Stimulator/Paradigm/ssvep/ssvep.py', 'paradigm_class_name': 'SSVEP'}, 'trigger_sender': {'port': 'COM4', 'triggerBoxHandle': 'serial', 'trigger_sender_class_file': 'Stimulator/facade/ExternalTriggerSend.py', 'trigger_sender_class_name': 'ExternalTriggerSend'}})
+2026-03-05 21:09:43.801 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:43.834 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的eeg_1消息
+2026-03-05 21:09:43.839 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='eeg_1', topic='group_1.data')
+2026-03-05 21:09:44.033 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的external_trigger消息
+2026-03-05 21:09:44.039 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='external_trigger', topic='collector_group_1.external_trigger')
+2026-03-05 21:09:44.469 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自team_0.group_1组件的report消息
+2026-03-05 21:09:44.474 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='team_0.group_1', message_key='report', topic='team_0.group_1.report')
+2026-03-05 21:09:44.794 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:45.034 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自collector_group_1组件的command_control消息
+2026-03-05 21:09:45.038 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='collector_group_1', message_key='command_control', topic='collector_group_1.command_control')
+2026-03-05 21:09:45.796 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:46.800 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:47.796 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:48.554 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的information消息
+2026-03-05 21:09:48.559 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='information', topic='group_1.data')
+2026-03-05 21:09:48.793 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:48.903 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的random_number_seeds消息
+2026-03-05 21:09:48.904 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='random_number_seeds', topic='stimulator_group_1.random_number_seeds')
+2026-03-05 21:09:49.204 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的feedback_control消息
+2026-03-05 21:09:49.210 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='feedback_control', topic='team_0.group_1.report')
+2026-03-05 21:09:49.389 - centralControllerLogger - ApplicationImplement.on_bind_message - DEBUG - 收到消息绑定请求，来自stimulator_group_1组件的command_control消息
+2026-03-05 21:09:49.393 - centralControllerLogger - ServiceCoordinator.on_bind_message - INFO - 绑定消息成功:MessageBindingModel(component_id='stimulator_group_1', message_key='command_control', topic='stimulator_group_1.command_control')
+2026-03-05 21:09:49.792 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:50.792 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:51.792 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:52.179 - centralControllerLogger - CentralManagementControlServer.start_group - INFO - 收到系统group_1组启动请求
+2026-03-05 21:09:52.183 - centralControllerLogger - ProcessManager.start_group - INFO - group_1采集设备信息发送
+2026-03-05 21:09:53.196 - centralControllerLogger - ProcessManager.start_group - INFO - 启动group_1采集设备数据发送
+2026-03-05 21:09:54.210 - centralControllerLogger - ProcessManager.start_group - INFO - group_1发送随机数种子: 0.28433100186311644
+2026-03-05 21:09:55.231 - centralControllerLogger - ProcessManager.start_group - INFO - group_1启动刺激组件
+2026-03-05 21:09:56.254 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:56.797 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:57.806 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:58.821 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:09:59.811 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:00.811 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:01.809 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:02.816 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:03.812 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:04.818 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:05.812 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:06.813 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:07.810 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:08.808 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:09.812 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:10.812 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:11.808 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:12.808 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:13.812 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:14.811 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:15.808 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:16.814 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:17.820 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:18.813 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:19.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:20.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:21.830 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:22.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:23.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:24.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:25.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:26.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:27.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:28.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:29.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:30.829 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:31.829 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:32.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:33.836 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:34.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:35.829 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:36.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:37.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:38.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:39.833 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:40.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:41.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:42.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:43.828 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:44.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:45.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:46.840 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:47.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:48.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:49.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:50.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:51.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:52.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:53.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:54.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:55.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:56.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:57.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:58.832 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:10:59.835 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:00.832 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:01.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:02.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:03.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:04.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:05.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:06.829 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:07.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:08.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:09.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:10.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:11.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:12.836 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:13.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:14.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:15.832 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:16.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:17.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:18.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:19.835 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:20.828 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:21.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:22.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:23.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:24.832 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:25.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:26.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:27.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:28.835 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:29.826 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:30.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:31.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:32.831 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:33.825 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:34.828 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:35.823 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:36.830 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:37.824 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:38.829 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:39.827 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:40.830 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求
+2026-03-05 21:11:41.822 - centralControllerLogger - CentralManagementControlServer.get_components_status_list - DEBUG - 收到获取组件状态请求

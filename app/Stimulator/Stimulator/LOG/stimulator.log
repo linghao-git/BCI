@@ -1,0 +1,121 @@
+2026-03-05 21:02:31.896 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统开始初始化
+2026-03-05 21:02:31.902 - stimulatorLogger - BusinessManager.initial - DEBUG - BusinessManager初始化完成
+2026-03-05 21:02:31.902 - stimulatorLogger - ConfigManager.initial - DEBUG - ConfigManager初始化完成
+2026-03-05 21:02:31.903 - stimulatorLogger - ParadigmManager.initial - DEBUG - ParadigmManager初始化完成
+2026-03-05 21:02:31.903 - stimulatorLogger - TriggerManager.initial - DEBUG - TriggerManager初始化完成
+2026-03-05 21:02:31.903 - stimulatorLogger - CommandController.initial - DEBUG - CommandController初始化完成
+2026-03-05 21:02:31.903 - stimulatorLogger - FeedbackConntroller.initial - DEBUG - FeedbackController初始化完成
+2026-03-05 21:02:31.903 - stimulatorLogger - RandomNumberSeedsController.initial - DEBUG - RandomNumberSeedsController初始化完成
+2026-03-05 21:02:31.903 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统初始化完成
+2026-03-05 21:02:32.310 - stimulatorLogger - ApplicationImplement.run - INFO - 系统开始启动
+2026-03-05 21:02:32.341 - stimulatorLogger - ParadigmManager.startup - DEBUG - 当前选择的paradigm为:SSVEP
+2026-03-05 21:02:37.153 - stimulatorLogger - ParadigmManager.startup - DEBUG - ParadigmManager启动完成
+2026-03-05 21:02:37.153 - stimulatorLogger - TriggerManager.startup - DEBUG - 当前选择的trigger send mode为:ExternalTriggerSend
+2026-03-05 21:02:37.163 - stimulatorLogger - TriggerManager.startup - DEBUG - TriggerManager启动完成
+2026-03-05 21:02:37.163 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前paradigm已获取
+2026-03-05 21:02:37.164 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前trigger send已获取
+2026-03-05 21:02:45.764 - stimulatorLogger - BusinessManager.choice_start_block - DEBUG - 本次实验的被试者id为1+起始block为8
+2026-03-05 21:02:46.186 - stimulatorLogger - BusinessManager.startup - DEBUG - BusinessManager启动完成
+2026-03-05 21:02:46.189 - stimulatorLogger - ConfigManager.startup - DEBUG - ConfigManager启动已完成
+2026-03-05 21:02:46.436 - stimulatorLogger - RandomNumberSeedsController.startup - DEBUG - RandomNumberSeedsController启动完成
+2026-03-05 21:02:46.638 - stimulatorLogger - FeedbackConntroller.startup - DEBUG - FeedbackController启动完成
+2026-03-05 21:02:46.915 - stimulatorLogger - CommandController.startup - DEBUG - CommandController启动完成
+2026-03-05 21:02:46.931 - stimulatorLogger - ApplicationImplement.run - INFO - 系统启动完成
+2026-03-05 21:02:51.367 - stimulatorLogger - RandomNumberSeedsController.receive_message - INFO - 收到random_number_seeds: RandomNumberSeedsModel(seeds=0.5763583183288574)
+2026-03-05 21:02:52.349 - stimulatorLogger - CommandController.receive_message - INFO - 收到命令控制消息: StartStimulationControlModel()
+2026-03-05 21:03:05.370 - stimulatorLogger - BusinessManager.send_information - DEBUG - 发送information package:DataMessageModel(package=InformationPackageModel(subject_id='1', block_id='8'))
+2026-03-05 21:03:33.678 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=25280.0)]))
+2026-03-05 21:03:34.635 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=26800.0)]))
+2026-03-05 21:03:35.589 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=28400.0)]))
+2026-03-05 21:03:36.597 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=30040.0)]))
+2026-03-05 21:03:37.538 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=31640.0)]))
+2026-03-05 21:03:38.503 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=33280.0)]))
+2026-03-05 21:03:39.439 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=34920.0)]))
+2026-03-05 21:03:40.360 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=36520.0)]))
+2026-03-05 21:03:41.189 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=38120.0)]))
+2026-03-05 21:03:41.500 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=39760.0)]))
+2026-03-05 21:05:43.597 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统开始初始化
+2026-03-05 21:05:43.602 - stimulatorLogger - BusinessManager.initial - DEBUG - BusinessManager初始化完成
+2026-03-05 21:05:43.602 - stimulatorLogger - ConfigManager.initial - DEBUG - ConfigManager初始化完成
+2026-03-05 21:05:43.602 - stimulatorLogger - ParadigmManager.initial - DEBUG - ParadigmManager初始化完成
+2026-03-05 21:05:43.602 - stimulatorLogger - TriggerManager.initial - DEBUG - TriggerManager初始化完成
+2026-03-05 21:05:43.603 - stimulatorLogger - CommandController.initial - DEBUG - CommandController初始化完成
+2026-03-05 21:05:43.603 - stimulatorLogger - FeedbackConntroller.initial - DEBUG - FeedbackController初始化完成
+2026-03-05 21:05:43.603 - stimulatorLogger - RandomNumberSeedsController.initial - DEBUG - RandomNumberSeedsController初始化完成
+2026-03-05 21:05:43.603 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统初始化完成
+2026-03-05 21:05:44.292 - stimulatorLogger - ApplicationImplement.run - INFO - 系统开始启动
+2026-03-05 21:05:44.339 - stimulatorLogger - ParadigmManager.startup - DEBUG - 当前选择的paradigm为:SSVEP
+2026-03-05 21:05:46.791 - stimulatorLogger - ParadigmManager.startup - DEBUG - ParadigmManager启动完成
+2026-03-05 21:05:46.792 - stimulatorLogger - TriggerManager.startup - DEBUG - 当前选择的trigger send mode为:ExternalTriggerSend
+2026-03-05 21:05:46.798 - stimulatorLogger - TriggerManager.startup - DEBUG - TriggerManager启动完成
+2026-03-05 21:05:46.799 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前paradigm已获取
+2026-03-05 21:05:46.799 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前trigger send已获取
+2026-03-05 21:05:51.008 - stimulatorLogger - BusinessManager.choice_start_block - DEBUG - 本次实验的被试者id为1+起始block为8
+2026-03-05 21:05:51.444 - stimulatorLogger - BusinessManager.startup - DEBUG - BusinessManager启动完成
+2026-03-05 21:05:51.445 - stimulatorLogger - ConfigManager.startup - DEBUG - ConfigManager启动已完成
+2026-03-05 21:05:51.723 - stimulatorLogger - RandomNumberSeedsController.startup - DEBUG - RandomNumberSeedsController启动完成
+2026-03-05 21:05:51.898 - stimulatorLogger - FeedbackConntroller.startup - DEBUG - FeedbackController启动完成
+2026-03-05 21:05:52.190 - stimulatorLogger - CommandController.startup - DEBUG - CommandController启动完成
+2026-03-05 21:05:52.205 - stimulatorLogger - ApplicationImplement.run - INFO - 系统启动完成
+2026-03-05 21:06:02.426 - stimulatorLogger - RandomNumberSeedsController.receive_message - INFO - 收到random_number_seeds: RandomNumberSeedsModel(seeds=0.22575883567333221)
+2026-03-05 21:06:03.399 - stimulatorLogger - CommandController.receive_message - INFO - 收到命令控制消息: StartStimulationControlModel()
+2026-03-05 21:06:16.865 - stimulatorLogger - BusinessManager.send_information - DEBUG - 发送information package:DataMessageModel(package=InformationPackageModel(subject_id='1', block_id='8'))
+2026-03-05 21:07:43.599 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统开始初始化
+2026-03-05 21:07:43.604 - stimulatorLogger - BusinessManager.initial - DEBUG - BusinessManager初始化完成
+2026-03-05 21:07:43.604 - stimulatorLogger - ConfigManager.initial - DEBUG - ConfigManager初始化完成
+2026-03-05 21:07:43.604 - stimulatorLogger - ParadigmManager.initial - DEBUG - ParadigmManager初始化完成
+2026-03-05 21:07:43.605 - stimulatorLogger - TriggerManager.initial - DEBUG - TriggerManager初始化完成
+2026-03-05 21:07:43.605 - stimulatorLogger - CommandController.initial - DEBUG - CommandController初始化完成
+2026-03-05 21:07:43.605 - stimulatorLogger - FeedbackConntroller.initial - DEBUG - FeedbackController初始化完成
+2026-03-05 21:07:43.605 - stimulatorLogger - RandomNumberSeedsController.initial - DEBUG - RandomNumberSeedsController初始化完成
+2026-03-05 21:07:43.605 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统初始化完成
+2026-03-05 21:07:43.905 - stimulatorLogger - ApplicationImplement.run - INFO - 系统开始启动
+2026-03-05 21:07:43.941 - stimulatorLogger - ParadigmManager.startup - DEBUG - 当前选择的paradigm为:SSVEP
+2026-03-05 21:07:45.887 - stimulatorLogger - ParadigmManager.startup - DEBUG - ParadigmManager启动完成
+2026-03-05 21:07:45.888 - stimulatorLogger - TriggerManager.startup - DEBUG - 当前选择的trigger send mode为:ExternalTriggerSend
+2026-03-05 21:07:45.895 - stimulatorLogger - TriggerManager.startup - DEBUG - TriggerManager启动完成
+2026-03-05 21:07:45.895 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前paradigm已获取
+2026-03-05 21:07:45.896 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前trigger send已获取
+2026-03-05 21:07:47.308 - stimulatorLogger - BusinessManager.choice_start_block - DEBUG - 本次实验的被试者id为1+起始block为1
+2026-03-05 21:07:47.583 - stimulatorLogger - BusinessManager.startup - DEBUG - BusinessManager启动完成
+2026-03-05 21:07:47.584 - stimulatorLogger - ConfigManager.startup - DEBUG - ConfigManager启动已完成
+2026-03-05 21:07:47.768 - stimulatorLogger - RandomNumberSeedsController.startup - DEBUG - RandomNumberSeedsController启动完成
+2026-03-05 21:07:47.871 - stimulatorLogger - FeedbackConntroller.startup - DEBUG - FeedbackController启动完成
+2026-03-05 21:07:48.090 - stimulatorLogger - CommandController.startup - DEBUG - CommandController启动完成
+2026-03-05 21:07:48.102 - stimulatorLogger - ApplicationImplement.run - INFO - 系统启动完成
+2026-03-05 21:09:42.816 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统开始初始化
+2026-03-05 21:09:42.821 - stimulatorLogger - BusinessManager.initial - DEBUG - BusinessManager初始化完成
+2026-03-05 21:09:42.821 - stimulatorLogger - ConfigManager.initial - DEBUG - ConfigManager初始化完成
+2026-03-05 21:09:42.821 - stimulatorLogger - ParadigmManager.initial - DEBUG - ParadigmManager初始化完成
+2026-03-05 21:09:42.822 - stimulatorLogger - TriggerManager.initial - DEBUG - TriggerManager初始化完成
+2026-03-05 21:09:42.822 - stimulatorLogger - CommandController.initial - DEBUG - CommandController初始化完成
+2026-03-05 21:09:42.822 - stimulatorLogger - FeedbackConntroller.initial - DEBUG - FeedbackController初始化完成
+2026-03-05 21:09:42.822 - stimulatorLogger - RandomNumberSeedsController.initial - DEBUG - RandomNumberSeedsController初始化完成
+2026-03-05 21:09:42.822 - stimulatorLogger - ApplicationImplement.initial - INFO - 系统初始化完成
+2026-03-05 21:09:43.479 - stimulatorLogger - ApplicationImplement.run - INFO - 系统开始启动
+2026-03-05 21:09:43.524 - stimulatorLogger - ParadigmManager.startup - DEBUG - 当前选择的paradigm为:SSVEP
+2026-03-05 21:09:45.902 - stimulatorLogger - ParadigmManager.startup - DEBUG - ParadigmManager启动完成
+2026-03-05 21:09:45.903 - stimulatorLogger - TriggerManager.startup - DEBUG - 当前选择的trigger send mode为:ExternalTriggerSend
+2026-03-05 21:09:45.908 - stimulatorLogger - TriggerManager.startup - DEBUG - TriggerManager启动完成
+2026-03-05 21:09:45.909 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前paradigm已获取
+2026-03-05 21:09:45.909 - stimulatorLogger - BusinessManager.startup - DEBUG - 当前trigger send已获取
+2026-03-05 21:09:48.383 - stimulatorLogger - BusinessManager.choice_start_block - DEBUG - 本次实验的被试者id为1+起始block为1
+2026-03-05 21:09:48.812 - stimulatorLogger - BusinessManager.startup - DEBUG - BusinessManager启动完成
+2026-03-05 21:09:48.814 - stimulatorLogger - ConfigManager.startup - DEBUG - ConfigManager启动已完成
+2026-03-05 21:09:49.099 - stimulatorLogger - RandomNumberSeedsController.startup - DEBUG - RandomNumberSeedsController启动完成
+2026-03-05 21:09:49.279 - stimulatorLogger - FeedbackConntroller.startup - DEBUG - FeedbackController启动完成
+2026-03-05 21:09:49.602 - stimulatorLogger - CommandController.startup - DEBUG - CommandController启动完成
+2026-03-05 21:09:49.620 - stimulatorLogger - ApplicationImplement.run - INFO - 系统启动完成
+2026-03-05 21:09:54.351 - stimulatorLogger - RandomNumberSeedsController.receive_message - INFO - 收到random_number_seeds: RandomNumberSeedsModel(seeds=0.28433099389076233)
+2026-03-05 21:09:55.388 - stimulatorLogger - CommandController.receive_message - INFO - 收到命令控制消息: StartStimulationControlModel()
+2026-03-05 21:10:09.332 - stimulatorLogger - BusinessManager.send_information - DEBUG - 发送information package:DataMessageModel(package=InformationPackageModel(subject_id='1', block_id='1'))
+2026-03-05 21:10:46.778 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=25280.0)]))
+2026-03-05 21:10:46.907 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=26800.0)]))
+2026-03-05 21:10:47.793 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=28400.0)]))
+2026-03-05 21:10:49.936 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=30040.0)]))
+2026-03-05 21:10:52.124 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=31640.0)]))
+2026-03-05 21:10:56.173 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=33280.0)]))
+2026-03-05 21:10:56.270 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=34920.0)]))
+2026-03-05 21:10:56.272 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=36520.0)]))
+2026-03-05 21:10:56.408 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=38120.0)]))
+2026-03-05 21:10:56.745 - stimulatorLogger - FeedbackConntroller.receive_message - INFO - 收到反馈信息: DataMessageModel(package=ResultPackageModel(result='11', report_source_information=[ReportSourceInformationModel(source_label='eeg_1', position=39760.0)]))

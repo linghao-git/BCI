@@ -1,0 +1,84 @@
+2026-03-05 21:02:29.879 - collectorLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:02:29.884 - collectorLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <Collector.control.ExternalTriggerServer.ExternalTriggerServer object at 0x000001A53B75D480>
+2026-03-05 21:02:29.888 - collectorLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:8972
+2026-03-05 21:02:29.889 - collectorLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:02:29.889 - collectorLogger - RPCController.startup - INFO - RPCController已启动
+2026-03-05 21:02:49.356 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=SendDeviceInfoControlModel())
+2026-03-05 21:02:50.268 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=StartDataSendingControlModel())
+2026-03-05 21:02:50.269 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - 开始读取D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data1/data1.dat数据
+2026-03-05 21:03:02.273 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772715776.0, trigger='250')
+2026-03-05 21:03:04.313 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data1/data1.dat数据读取完毕
+2026-03-05 21:03:04.313 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - 开始读取D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data2/data2.dat数据
+2026-03-05 21:03:06.383 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772715776.0, trigger='242')
+2026-03-05 21:03:14.871 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data2/data2.dat数据读取完毕
+2026-03-05 21:03:57.756 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=SendDeviceInfoControlModel())
+2026-03-05 21:03:58.769 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=StartDataSendingControlModel())
+2026-03-05 21:03:58.770 - collectorLogger - CommandController.receive_message - ERROR - Business status is not BusinessStatusEnum.READY, now is BusinessStatusEnum.DATASENDING
+2026-03-05 21:04:03.377 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=SendDeviceInfoControlModel())
+2026-03-05 21:04:04.379 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=StartDataSendingControlModel())
+2026-03-05 21:04:04.379 - collectorLogger - CommandController.receive_message - ERROR - Business status is not BusinessStatusEnum.READY, now is BusinessStatusEnum.DATASENDING
+2026-03-05 21:05:44.221 - collectorLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:05:44.224 - collectorLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <Collector.control.ExternalTriggerServer.ExternalTriggerServer object at 0x000001CEB1DBD480>
+2026-03-05 21:05:44.232 - collectorLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:8972
+2026-03-05 21:05:44.233 - collectorLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:05:44.233 - collectorLogger - RPCController.startup - INFO - RPCController已启动
+2026-03-05 21:06:00.470 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=SendDeviceInfoControlModel())
+2026-03-05 21:06:01.359 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=StartDataSendingControlModel())
+2026-03-05 21:06:01.360 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - 开始读取D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data1/data1.dat数据
+2026-03-05 21:06:13.782 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716032.0, trigger='250')
+2026-03-05 21:06:17.838 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data1/data1.dat数据读取完毕
+2026-03-05 21:06:17.838 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - 开始读取D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data2/data2.dat数据
+2026-03-05 21:06:17.896 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716032.0, trigger='242')
+2026-03-05 21:06:30.574 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data2/data2.dat数据读取完毕
+2026-03-05 21:07:42.950 - collectorLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:07:42.951 - collectorLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <Collector.control.ExternalTriggerServer.ExternalTriggerServer object at 0x000001F091ADD480>
+2026-03-05 21:07:42.955 - collectorLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:8972
+2026-03-05 21:07:42.955 - collectorLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:07:42.955 - collectorLogger - RPCController.startup - INFO - RPCController已启动
+2026-03-05 21:09:43.362 - collectorLogger - GrpcServer.startup - INFO - Starting GRPC Server
+2026-03-05 21:09:43.364 - collectorLogger - GrpcServer.startup - DEBUG - GRPC Server add servicer <Collector.control.ExternalTriggerServer.ExternalTriggerServer object at 0x0000020309C8D480>
+2026-03-05 21:09:43.369 - collectorLogger - GrpcServer.startup - INFO - GRPC Server listening on [::]:8972
+2026-03-05 21:09:43.369 - collectorLogger - GrpcServer.startup - INFO - GRPC Server started
+2026-03-05 21:09:43.369 - collectorLogger - RPCController.startup - INFO - RPCController已启动
+2026-03-05 21:09:52.359 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=SendDeviceInfoControlModel())
+2026-03-05 21:09:53.273 - collectorLogger - CommandController.receive_message - INFO - 收到命令控制消息: CollectorControlModel(package=StartDataSendingControlModel())
+2026-03-05 21:09:53.274 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - 开始读取D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data1/data1.dat数据
+2026-03-05 21:10:06.243 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716160.0, trigger='250')
+2026-03-05 21:10:10.082 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data1/data1.dat数据读取完毕
+2026-03-05 21:10:10.083 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - 开始读取D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data2/data2.dat数据
+2026-03-05 21:10:10.353 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716160.0, trigger='242')
+2026-03-05 21:10:11.441 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716160.0, trigger='245')
+2026-03-05 21:10:13.625 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716160.0, trigger='25')
+2026-03-05 21:10:17.675 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716160.0, trigger='241')
+2026-03-05 21:10:18.773 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716160.0, trigger='245')
+2026-03-05 21:10:20.941 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716160.0, trigger='26')
+2026-03-05 21:10:23.250 - collectorLogger - VirtualReceiverImplement.__read_data - INFO - D:\YAN\BCI\bci-abcdef-main\app\Collector\Collector/receiver/virtual_receiver/data/S1/data2/data2.dat数据读取完毕
+2026-03-05 21:10:24.930 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:10:26.018 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:10:28.197 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='14')
+2026-03-05 21:10:32.198 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:10:33.311 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:10:35.514 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='40')
+2026-03-05 21:10:39.511 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:10:40.597 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:10:42.778 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='5')
+2026-03-05 21:10:46.780 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:10:49.940 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:10:52.128 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='1')
+2026-03-05 21:10:56.176 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:10:59.284 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:11:01.442 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='19')
+2026-03-05 21:11:05.525 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:11:06.604 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:11:08.758 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='39')
+2026-03-05 21:11:12.757 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:11:13.847 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:11:16.006 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='24')
+2026-03-05 21:11:20.010 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:11:21.115 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:11:23.274 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='29')
+2026-03-05 21:11:27.273 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:11:28.350 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')
+2026-03-05 21:11:30.505 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='32')
+2026-03-05 21:11:34.505 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='241')
+2026-03-05 21:11:35.588 - collectorLogger - ExternalTriggerServer.trigger - DEBUG - received external trigger message ExternalTriggerModel(timestamp=1772716288.0, trigger='245')

@@ -1,0 +1,36 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="aiofiles" />
+          <option value="confluent-kafka" />
+          <option value="dukpy" />
+          <option value="grpcio" />
+          <option value="html2text" />
+          <option value="injector" />
+          <option value="javascripthon" />
+          <option value="Jinja2" />
+          <option value="joblib" />
+          <option value="kazoo" />
+          <option value="lazy_loader" />
+          <option value="loguru" />
+          <option value="mapclassify" />
+          <option value="MarkupSafe" />
+          <option value="mne" />
+          <option value="networkx" />
+          <option value="platformdirs" />
+          <option value="pooch" />
+          <option value="protobuf" />
+          <option value="PyQt5" />
+          <option value="PyQt5-Qt5" />
+          <option value="PyQt5_sip" />
+          <option value="scikit-learn" />
+          <option value="threadpoolctl" />
+          <option value="win32-setctime" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
